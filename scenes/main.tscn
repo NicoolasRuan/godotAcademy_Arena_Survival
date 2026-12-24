@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bg54vkbx06psr"]
+
+[ext_resource type="Script" uid="uid://bjvn4dgcxtoif" path="res://scripts/main.gd" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://txympqc3q28u" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://2j0t77iyb2hn" path="res://scenes/bullet.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://uf6l2hy4qgqs" path="res://scenes/enemy.tscn" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://dm7r7qfowjx6o" path="res://scenes/hud.tscn" id="5_tbgi4"]
+
+[node name="Main" type="Node2D" unique_id=127319785]
+script = ExtResource("1_0wfyh")
+bullet = ExtResource("2_0wfyh")
+enemy = ExtResource("4_jyhfs")
+
+[node name="Player" parent="." unique_id=1235576054 instance=ExtResource("1_o5qli")]
+position = Vector2(248, 114)
+
+[node name="Hud" parent="." unique_id=1786152521 instance=ExtResource("5_tbgi4")]
+
+[node name="Timer" type="Timer" parent="." unique_id=222543831]
+autostart = true
+
+[connection signal="shoot" from="Player" to="." method="_on_player_shoot"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

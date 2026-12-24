@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dm7r7qfowjx6o"]
+
+[ext_resource type="Script" uid="uid://5s8b2bb72hv2" path="res://scenes/hud.gd" id="1_ahhtf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_y25gk"]
+font_size = 31
+outline_size = 20
+outline_color = Color(1, 0.19607843, 0, 1)
+shadow_size = 28
+shadow_color = Color(0, 0, 0.11764706, 1)
+shadow_offset = Vector2(-0.345, 1)
+stacked_outline_count = 1
+stacked_shadow_count = 1
+
+[node name="Hud" type="CanvasLayer" unique_id=1786152521]
+script = ExtResource("1_ahhtf")
+
+[node name="Points" type="Label" parent="." unique_id=139968022]
+offset_left = 11.0
+offset_top = -8.0
+offset_right = 234.0
+offset_bottom = 66.0
+text = "points: 0"
+label_settings = SubResource("LabelSettings_y25gk")
+vertical_alignment = 1
+uppercase = true
+
+[node name="Enemies" type="Label" parent="." unique_id=839061807]
+offset_left = 10.0
+offset_top = 24.995003
+offset_right = 356.0
+offset_bottom = 116.0
+text = "enemies alive: 0"
+label_settings = SubResource("LabelSettings_y25gk")
+vertical_alignment = 1
+uppercase = true

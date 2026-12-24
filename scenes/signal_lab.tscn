@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cno8ocywjow51"]
+
+[ext_resource type="Script" uid="uid://cx1xji4da82dh" path="res://scripts/signal_lab.gd" id="1_8vyvh"]
+
+[node name="SignalLab" type="Node" unique_id=253823005]
+script = ExtResource("1_8vyvh")
